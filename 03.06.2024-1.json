@@ -1,0 +1,25 @@
+{
+    "name": "Justin Watkins",
+    "age": 34,
+    "address": {
+        "street": "Smith Stravenue",
+        "city": "Lake Timothy",
+        "state": "Ohio",
+        "zip": "12998"
+    },
+    "contact": {
+        "phone": "(662)556-4900",
+        "servicePhone": "800640504"
+    },
+    "birthday": "1991-28-04",
+    "ip": "84.201.34.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose the one left decision water. Be way democratic tough seem.",
+        "bio": "Control could assume side. Occur same might.\nServe develop able tree. Fight test newspaper full painting. Remain miss third he design experience thus writer. We act hundred yourself know box."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
