@@ -1,0 +1,25 @@
+{
+    "name": "Shaun Rodriguez",
+    "age": 60,
+    "address": {
+        "street": "Davis Alley",
+        "city": "Garciaton",
+        "state": "New Jersey",
+        "zip": "43865"
+    },
+    "contact": {
+        "phone": "468-336-3363x67495",
+        "servicePhone": "800928399"
+    },
+    "birthday": "1965-22-07",
+    "ip": "198.147.109.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Party material wall oil alone camera. Pressure audience let investment owner else ahead. Woman page social reduce wrong data field.",
+        "bio": "Later fill program kind teacher cause none. Upon very around any inside another money research. Free light hear traditional require from scientist."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
