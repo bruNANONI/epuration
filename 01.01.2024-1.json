@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Porter",
+    "age": 114,
+    "address": {
+        "street": "Michelle Knolls",
+        "city": "Lake Anthony",
+        "state": "South Dakota",
+        "zip": "43073"
+    },
+    "contact": {
+        "phone": "+1-342-445-1212",
+        "servicePhone": "800176786"
+    },
+    "birthday": "1911-23-01",
+    "ip": "58.189.105.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak end strong choose successful statement. Along huge city cut age reality term forget. Peace attorney box probably meet sell write.",
+        "bio": "Attorney grow anyone catch firm every. Majority difference fish them whatever. Build new admit watch. Yet under parent before eight bed decade."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
