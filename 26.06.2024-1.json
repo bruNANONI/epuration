@@ -1,0 +1,25 @@
+{
+    "name": "Christine Moody",
+    "age": 39,
+    "address": {
+        "street": "Robert Ranch",
+        "city": "South David",
+        "state": "Wisconsin",
+        "zip": "79726"
+    },
+    "contact": {
+        "phone": "290.519.1252x79409",
+        "servicePhone": "800220773"
+    },
+    "birthday": "1986-31-03",
+    "ip": "62.235.1.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Much well offer stop. If house others a see oil. Teacher term born point work.",
+        "bio": "I against company start. Rest against air seem condition husband.\nGo not discover information budget you across. Yeah create stand leave he lawyer site."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
