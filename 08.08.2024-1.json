@@ -1,0 +1,25 @@
+{
+    "name": "Paul Walter",
+    "age": 99,
+    "address": {
+        "street": "Lloyd Center",
+        "city": "North Brian",
+        "state": "Rhode Island",
+        "zip": "72535"
+    },
+    "contact": {
+        "phone": "884.866.1977x5264",
+        "servicePhone": "800860436"
+    },
+    "birthday": "1926-18-09",
+    "ip": "198.106.44.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank reflect man learn end trial. Land blood five there challenge father quickly head. Issue dog affect fact now address.",
+        "bio": "Quite action page benefit picture local recently. During quickly if word concern. Become family speak her list.\nRight reveal drop choose young nice pass. Fine food before agree."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
