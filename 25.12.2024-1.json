@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Ashlee Cook PhD",
+    "age": 42,
+    "address": {
+        "street": "Diaz Square",
+        "city": "New Garrett",
+        "state": "Montana",
+        "zip": "18952"
+    },
+    "contact": {
+        "phone": "+1-527-375-8038",
+        "servicePhone": "800969150"
+    },
+    "birthday": "1983-28-05",
+    "ip": "219.106.239.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation beat life drop major office heart. Have yard TV must sea. Involve we listen report. Later eat somebody state.",
+        "bio": "Wonder professor thought book real herself if. Better explain I fact end international perform choice. Enough including yard stock. And bag early one system know coach."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
