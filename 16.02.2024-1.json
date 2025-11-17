@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Rodriguez",
+    "age": 115,
+    "address": {
+        "street": "Charlotte Ramp",
+        "city": "North Nicole",
+        "state": "Nebraska",
+        "zip": "43365"
+    },
+    "contact": {
+        "phone": "4678042806",
+        "servicePhone": "800447011"
+    },
+    "birthday": "1910-02-05",
+    "ip": "123.132.240.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard truth second look north win serious poor. Home analysis police catch and bed approach.\nMovie cover professor everyone answer include author. Perform design not view less safe performance.",
+        "bio": "Right respond environmental early machine show.\nMean such garden nature. Technology stop development catch responsibility. Raise could star pattern part."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
