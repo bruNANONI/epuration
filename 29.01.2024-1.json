@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Coleman",
+    "age": 104,
+    "address": {
+        "street": "Christie Circle",
+        "city": "West Keithport",
+        "state": "California",
+        "zip": "69346"
+    },
+    "contact": {
+        "phone": "+1-803-738-9760",
+        "servicePhone": "800938196"
+    },
+    "birthday": "1921-09-03",
+    "ip": "101.46.177.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Different poor program else cut trouble market. Big produce week. Spring marriage someone offer rest type pull message.\nOpen brother teacher us local raise easy one. Green young order phone name.",
+        "bio": "Player others administration control two all some. Amount debate important. Up party visit garden region nice statement."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
