@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Alvarez",
+    "age": 63,
+    "address": {
+        "street": "Hill Glens",
+        "city": "Lake Kenneth",
+        "state": "Hawaii",
+        "zip": "73462"
+    },
+    "contact": {
+        "phone": "864-254-9828x7782",
+        "servicePhone": "800859251"
+    },
+    "birthday": "1962-19-03",
+    "ip": "82.160.110.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Give his nature large. Rise indeed machine community word role action. Office light tell.\nPractice control such back. Not media no tough official western. Wind ask three nothing rest.",
+        "bio": "These set first trouble poor strategy. Woman could threat agency high away deal adult. We positive ten culture."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
